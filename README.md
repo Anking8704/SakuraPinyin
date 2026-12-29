@@ -2,14 +2,14 @@
 
 Windows 和 Android 的中文拼音与日语输入法。支持全拼、简拼、错拼纠正、分段改词、本机学习和罗马字输入。
 
-[官网下载与安装指南](https://niefei.work/sakura-pinyin/) · [备用站](https://anking8704.github.io/LumiCode/sakura-pinyin/) · [Windows 更新说明](https://github.com/Anking8704/SakuraPinyin/releases/tag/v0.15.1) · [安卓更新说明](https://github.com/Anking8704/SakuraPinyin/releases/tag/v0.14.0)
+[官网下载与安装指南](https://niefei.work/sakura-pinyin/) · [备用站](https://anking8704.github.io/LumiCode/sakura-pinyin/) · [Windows 更新说明](https://github.com/Anking8704/SakuraPinyin/releases/tag/v0.15.1) · [安卓更新说明](https://github.com/Anking8704/SakuraPinyin/releases/tag/v0.16.0)
 
 ## 下载
 
 | 系统 | 标准版 | 离线完整版 |
 | --- | --- | --- |
 | Windows 11 x64 · 0.15.1 | [ZIP · 128.7 MiB](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.15.1/Sakura-Pinyin-0.15.1-Standard-Windows-x64.zip) · [SHA-256](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.15.1/Sakura-Pinyin-0.15.1-Standard-SHA256.txt) | [ZIP · 879.4 MiB](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.15.1/Sakura-Pinyin-0.15.1-Windows-x64.zip) · [SHA-256](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.15.1/Sakura-Pinyin-0.15.1-SHA256.txt) |
-| Android 8.0+ · 0.14.0 | [APK · 116.6 MiB](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.14.0/Sakura-Pinyin-0.14.0-Standard-Android.apk) · [SHA-256](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.14.0/Sakura-Pinyin-0.14.0-Standard-SHA256.txt) | [APK · 971.7 MiB](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.14.0/Sakura-Pinyin-0.14.0-Android.apk) · [SHA-256](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.14.0/Sakura-Pinyin-0.14.0-SHA256.txt) |
+| Android 8.0+ · 0.16.0 | [APK · 119.0 MiB](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.16.0/Sakura-Pinyin-0.16.0-Standard-Android.apk) · [SHA-256](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.16.0/Sakura-Pinyin-0.16.0-Standard-SHA256.txt) | [APK · 974.1 MiB](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.16.0/Sakura-Pinyin-0.16.0-Android.apk) · [SHA-256](https://github.com/Anking8704/SakuraPinyin/releases/download/v0.16.0/Sakura-Pinyin-0.16.0-SHA256.txt) |
 
 两版都能离线打字、学习常用字词和识别英日文。只想打字或已有云翻译密钥，选标准版即可。需要断网翻译时，选内置中、英、日翻译模型的离线完整版。
 
@@ -34,7 +34,11 @@ Windows 和 Android 的中文拼音与日语输入法。支持全拼、简拼、
 
 更新会保留默认输入法、个人词库和已学记忆。Windows 程序尚无受信任的 Authenticode 签名。遇到设备策略限制，请勿关闭安全设置。
 
-## 安卓键盘
+## 安卓键盘 0.16.0
+
+- **升级**　Android 8.0 及以上任选一个 APK。装过官方旧版的用户可直接覆盖安装，保留原有设置和学习记录。
+- **日语手写**　长按「中英」，点花心「日语」，点工具栏上的笔形键。五十音表也有同一入口。一次写一个字，点候选后继续写。从假名表进入时，按系统返回可回到刚才的分组和位置。点左下角的键盘图标返回打字。
+- **按字形选字**　「混写」识别日文汉字和平、片假名。点「あ」筛选平假名，点「ア」筛选片假名。切换时会用原笔迹重新识别。手写只在本机运行，两版都能离线使用。
 
 - 左右滑动候选栏找字，点右侧箭头展开更多候选。长按第一排输入数字，点「符」找符号和表情。找不到笔形键时，在设置中打开「显示手写键」。
 - 轻点「中英」切换英文直输。选「中译英」或「中译日」时，空格选词，句号后可以继续写。手机点「译英」或「译日」，电脑按回车才翻译整句。
@@ -47,6 +51,8 @@ Windows 和 Android 的中文拼音与日语输入法。支持全拼、简拼、
 
 翻译和 AI 需按实际需要配置。使用云端功能时，待译文字或提问及近期对话会发给所选服务，可能产生费用。安卓截图授权只取一帧，图片留在手机上。**配置云端密钥并开启「截图后自动云翻译」时，授权截图会向服务商发送整屏识别文字。** 请避开验证码、密码及私人消息。
 
-手写模型使用 Make Me a Hanzi 公开笔画数据。独立文件 `assets/ink/sakura.ink` 可依文鼎公众授权书提取和再分发，详见 APK 内的 `assets/licenses/Ink.txt` 和 `ARPHICPL.TXT`。日语转换数据基于 Mozc 的开放词典，许可和修改说明见 Windows 包内的 `licenses/Japanese.txt` 或 APK 内的 `assets/licenses/Japanese.txt`。
+中文手写模型使用 Make Me a Hanzi 公开笔画数据。独立文件 `assets/ink/sakura.ink` 可依文鼎公众授权书提取和再分发，详见 APK 内的 `assets/licenses/Ink.txt` 和 `ARPHICPL.TXT`。日语转换数据基于 Mozc 的开放词典，许可和修改说明见 Windows 包内的 `licenses/Japanese.txt` 或 APK 内的 `assets/licenses/Japanese.txt`。
+
+日语手写数据基于 [KanjiVG](https://kanjivg.tagaini.net/) 笔画，经筛选、扩增、训练和量化。原始数据由 Ulrich Apel 和 KanjiVG 贡献者提供。独立模型文件 `assets/ink/japanese.ink` 采用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，可从 APK 提取。来源与修改说明见 `assets/licenses/JapaneseInk.txt`。
 
 本仓库只用于发布安装包、校验值和说明。GitHub 自动生成的仓库归档只含说明和公开更新清单。第三方许可随安装包附带，Windows 见「第三方说明.txt」和 licenses，Android 见 APK 内的 assets/licenses。
